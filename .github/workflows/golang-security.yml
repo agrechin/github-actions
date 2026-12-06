@@ -13,8 +13,12 @@ on:
         type: string
         default: stable
 
+permissions: {}
+
 jobs:
   golang-security:
+    permissions:
+      contents: read
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code

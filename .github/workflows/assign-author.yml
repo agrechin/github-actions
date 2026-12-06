@@ -8,8 +8,13 @@ on:
     types: [opened, reopened]
   workflow_call:
 
+permissions: {}
+
 jobs:
   assign-author:
+    permissions:
+      issues: write
+      pull-requests: write
     runs-on: ubuntu-latest
     steps:
       - uses: toshimaru/auto-author-assign@4d585cc37690897bd9015942ed6e766aa7cdb97f # v3.0.1

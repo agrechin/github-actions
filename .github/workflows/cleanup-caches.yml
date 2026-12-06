@@ -7,8 +7,12 @@ on:
       - closed
   workflow_call:
 
+permissions: {}
+
 jobs:
   cleanup-caches:
+    permissions:
+      actions: write
     runs-on: ubuntu-latest
     steps:
       - name: Cleanup

@@ -6,8 +6,14 @@ on:
     - cron: 45 21 * * FRI
   workflow_call:
 
+permissions: {}
+
 jobs:
   close-issues-and-mrs:
+    permissions:
+      contents: write # only for delete-branch option
+      issues: write
+      pull-requests: write
     runs-on: ubuntu-latest
     steps:
       - uses: actions/stale@5f858e3efba33a5ca4407a664cc011ad407f2008 # v10.1.0

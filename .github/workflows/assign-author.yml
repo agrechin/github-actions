@@ -4,7 +4,7 @@ name: assign-author
 on:
   issues:
     types: [opened, reopened]
-  pull_request_target: # zizmor: ignore[dangerous-triggers] only assigns the author; no checkout or PR code runs
+  pull_request:
     types: [opened, reopened]
   workflow_call:
 
